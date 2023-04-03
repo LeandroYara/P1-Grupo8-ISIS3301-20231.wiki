@@ -10,7 +10,7 @@ Diapositivas: https://uniandes-my.sharepoint.com/:p:/g/personal/da_bernalc1_unia
 
 También esta guardado el pptx en la carpeta "data" del repositorio.
 
-Video: 
+Video: https://clipchamp.com/watch/tG5ykwHgPdZ
 
 ### Notebook ejecutado:
 
